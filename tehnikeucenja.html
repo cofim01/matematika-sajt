@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://kit.fontawesome.com/5bd33e4989.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/tehnikeucenja.css" />
+    <title>Logic Matematika - Tehnike učenja za bolji uspeh</title>
+  </head>
+  <body>
+    <div class="meni-gornji" id="meni">
+      <div class="container">
+        <a href="index.html" id="logo-ime">LOGIC MATEMATIKA</a>
+        <nav class="nav-linkovi">
+          <a href="predmeti.html" id="pr"><i class="fa-solid fa-book"></i>PAKETI</a>
+          <a href="tehnikeucenja.html" id="th"><i class="fa-solid fa-brain"></i>TEHNIKE UČENJA</a>
+          <a href="onama.html" id="rg"><i class="fa-solid fa-user"></i>O NAMA</a>
+          <a href="index.html#kontakt" class="dugme-kontakt"><i class="fa-solid fa-phone"></i>KONTAKT</a>
+        </nav>
+        <a href="javascript:void(0);" class="ikonica" onclick="funkcijaPadajuciMeni()">
+          <i class="fa-solid fa-bars"></i>
+        </a>
+      </div>
+    </div>
+
+    <main class="tehnike-container">
+      <div class="tehnike-header">
+        <h1>Tehnike učenja</h1>
+        <p>Ovladajte metodama koje će vam pomoći da lakše i efikasniji učite matematiku</p>
+      </div>
+
+      <div class="tehnike-grid">
+        <!-- Pomodoro tehnika -->
+        <div class="tehnika-kartica">
+          <div class="tehnika-ikona">
+            <i class="fa-solid fa-clock"></i>
+          </div>
+          <h2>Pomodoro tehnika</h2>
+          <p>
+            Pomodoro tehnika učenja predstavlja tehniku upravljanja vremenom.
+            Kvalitetno organizovanje i upravljanje vremenom prilikom učenja je
+            ključno za postizanje uspešnih rezultata. Učenje se deli na periode:
+            25 minuta učenja, zatim 5 minuta odmora.
+          </p>
+          
+          <div class="pomodoro-widget">
+            <div class="timer-display">
+              <div class="timer-label">Vreme</div>
+              <div id="time">25:00</div>
+            </div>
+            <div class="timer-controls">
+              <button id="start" class="timer-btn">Start</button>
+              <button id="stop" class="timer-btn" style="display:none;">Pause</button>
+              <button id="resume" class="timer-btn" style="display:none;">Resume</button>
+              <button id="reset" class="timer-btn">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memo tehnika -->
+        <div class="tehnika-kartica">
+          <div class="tehnika-ikona">
+            <i class="fa-solid fa-note-sticky"></i>
+          </div>
+          <h2>Memo tehnika</h2>
+          <p>
+            Kartice za učenje predstavljaju sjajan alat za učenje. Pomoću
+            kartica za učenje se pamćenje gradiva znatno olakšava. 
+            Tehnika se zasniva na tome da se na kartici stave ključne reči
+            i pojmovi, a zatim se ti isti pojmovi dublje objašnjavaju.
+          </p>
+          <button class="tehnika-dugme" id="dugme-memo">Nauči više</button>
+          <div style="height: 140px;"></div>
+        </div>
+
+        <!-- Brzo čitanje -->
+        <div class="tehnika-kartica">
+          <div class="tehnika-ikona">
+            <i class="fa-solid fa-book-open-reader"></i>
+          </div>
+          <h2>Brzo čitanje</h2>
+          <p>
+            Brzo čitanje predstavlja proces ubrzanog čitanja i upijanja reči.
+            Tokom brzog čitanja skeniramo i zapisujemo ključne pojmove dok
+            istovremeno stvaramo opštu sliku o gradivu, što omogućava
+            brže i efikasnije učenje.
+          </p>
+          <button class="tehnika-dugme" id="dugme-citanje">Nauči više</button>
+        </div>
+
+        <!-- Mape uma -->
+        <div class="tehnika-kartica">
+          <div class="tehnika-ikona">
+            <i class="fa-solid fa-diagram-project"></i>
+          </div>
+          <h2>Mape uma</h2>      
+          <p>
+            Mape uma predstavljaju vizuelan način učenja koji nam pomaže u
+            efikasnijem pamćenju gradiva. Oko centralnog pojma se pomoću 
+            različitih boja i linija strukturiraju povezani pojmovi,
+            što omogućava lakše razumevanje veza između koncepata.
+          </p>
+          <button class="tehnika-dugme" id="dugme-mape">Napravi svoju!</button>
+        </div>
+      </div>
+    </main>
+
+    <div class="strelica-gore">
+      <a href="#" id="strelica-pocetak">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+
+    <footer class="donji-meni">
+      <div class="container">
+        <div class="footer-sadrzaj">
+          <div class="footer-logo">
+            <h3>LOGIC MATEMATIKA</h3>
+            <p>Vaš put ka uspehu u matematici</p>
+          </div>
+          <div class="footer-linkovi">
+            <h4>Brzi linkovi</h4>
+            <a href="predmeti.html">Paketi časova</a>
+            <a href="tehnikeucenja.html">Tehnike učenja</a>
+            <a href="onama.html">O nama</a>
+            <a href="index.html#kontakt">Kontakt</a>
+          </div>
+          <div class="footer-kontakt">
+            <h4>Kontaktirajte nas</h4>
+            <p><i class="fa-solid fa-phone"></i> +381 64 123 4567</p>
+            <p><i class="fa-solid fa-envelope"></i> info@logicmatematika.rs</p>
+            <div class="footer-socijal">
+              <a href="https://www.instagram.com/" target="__blank"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+              <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-copyright">
+          <p>© 2025 Logic Matematika. Sva prava zadržana.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script/global.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.1.js" integrity="sha256-3zlB5s2uwoUzrXK3BT7AX3FyvojsraNFxCc2vC/7pNI=" crossorigin="anonymous"></script>
+    <script src="script/tehnikeucenja.js"></script>
+  </body>
+</html>

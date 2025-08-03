@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <title>Prijava za grupni čas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://kit.fontawesome.com/5bd33e4989.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/global.css">
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .form-container {
+      max-width: 650px;
+      margin: 80px auto 40px;
+      background: white;
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 26px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 15px;
+      transition: border-color 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #2563eb;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+
+    button {
+      width: 100%;
+      background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+      color: white;
+      font-weight: bold;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+    }
+
+    .info-note {
+      font-size: 14px;
+      margin-top: 15px;
+      color: #666;
+      text-align: center;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+    <div class="meni-gornji" id="meni">
+      <div class="container">
+        <a href="index.html" id="logo-ime">LOGIC MATEMATIKA</a>
+        <nav class="nav-linkovi">
+          <a href="predmeti.html" id="pr"><i class="fa-solid fa-book"></i>PAKETI</a>
+          <a href="tehnikeucenja.html" id="th"><i class="fa-solid fa-brain"></i>TEHNIKE UČENJA</a>
+          <a href="onama.html" id="rg"><i class="fa-solid fa-user"></i>O NAMA</a>
+          <a href="index.html#kontakt" class="dugme-kontakt"><i class="fa-solid fa-phone"></i>KONTAKT</a>
+        </nav>
+        <a href="javascript:void(0);" class="ikonica" onclick="funkcijaPadajuciMeni()">
+          <i class="fa-solid fa-bars"></i>
+        </a>
+      </div>
+    </div>
+
+  <div class="form-container">
+    <h2>Prijava za grupni čas</h2>
+
+    <form action="https://formsubmit.co/fmrdak@gmail.com" method="POST">
+      <label for="ime">Ime i prezime</label>
+      <input type="text" id="ime" name="Ime i prezime" required>
+
+      <label for="telefon">Broj telefona</label>
+      <input type="text" id="telefon" name="Broj telefona" required>
+
+      <label for="razred">Razred</label>
+      <input type="text" id="razred" name="Razred" required>
+
+      <label for="gradivo">Koje oblasti bi voleli da predjemo na času?</label>
+      <textarea id="gradivo" name="Gradivo" rows="3" required></textarea>
+
+      <label for="termin">Termini koji Vam odgovaraju</label>
+      <input type="text" id="termin" name="Predloženi termin" placeholder="Npr. radni dani posle 18h, vikendom pre podne..." required>
+
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="http://127.0.0.1:5500/hvalagrupnicasovi.html">
+
+      <button type="submit">Pošalji prijavu</button>
+
+      <p class="info-note">
+        *Termin je na upit i zavisi od broja prijavljenih učenika.<br>
+        Nakon prijave, bićete kontaktirani putem telefona.
+      </p>
+    </form>
+  </div>
+
+    <footer class="donji-meni">
+      <div class="container">
+        <div class="footer-sadrzaj">
+          <div class="footer-logo">
+            <h3>LOGIC MATEMATIKA</h3>
+            <p>Vaš put ka uspehu u matematici</p>
+          </div>
+          <div class="footer-linkovi">
+            <h4>Brzi linkovi</h4>
+            <a href="predmeti.html">Paketi časova</a>
+            <a href="tehnikeucenja.html">Tehnike učenja</a>
+            <a href="onama.html">O nama</a>
+            <a href="index.html#kontakt">Kontakt</a>
+          </div>
+          <div class="footer-kontakt">
+            <h4>Kontaktirajte nas</h4>
+            <p><i class="fa-solid fa-phone"></i> +381 64 123 4567</p>
+            <p><i class="fa-solid fa-envelope"></i> info@logicmatematika.rs</p>
+            <div class="footer-socijal">
+              <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+              <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-copyright">
+          <p>© 2025 Logic Matematika. Sva prava zadržana.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script/global.js"></script>
+</body>
+</html>

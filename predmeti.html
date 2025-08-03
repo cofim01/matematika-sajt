@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="https://kit.fontawesome.com/5bd33e4989.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/predmeti.css" />
+    <title>LOGIC Matematika - Pogledajte nasu ponudu časova</title>
+  </head>
+  <body>
+    <div class="meni-gornji" id="meni">
+      <div class="container">
+        <a href="index.html" id="logo-ime">LOGIC MATEMATIKA</a>
+        <nav class="nav-linkovi">
+          <a href="predmeti.html" id="pr"><i class="fa-solid fa-book"></i>PAKETI</a>
+          <a href="tehnikeucenja.html" id="th"><i class="fa-solid fa-brain"></i>TEHNIKE UČENJA</a>
+          <a href="onama.html" id="rg"><i class="fa-solid fa-user"></i>O NAMA</a>
+          <a href="index.html#kontakt" class="dugme-kontakt"><i class="fa-solid fa-phone"></i>KONTAKT</a>
+        </nav>
+        <a href="javascript:void(0);" class="ikonica" onclick="funkcijaPadajuciMeni()">
+          <i class="fa-solid fa-bars"></i>
+        </a>
+      </div>
+    </div>
+
+    <main class="paketi-section">
+      <h2 class="section-title">Paketi časova matematike</h2>
+      <div class="paketi-container">
+        <!-- Individualni časovi -->
+        <div class="paket-box">
+          <div class="paket-header">
+            <div class="paket-icon">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <h3>Individualni časovi</h3>
+          </div>
+          <ul class="paket-list">
+            <li>Individualni pristup svakom učeniku</li>
+            <li>Prilagođeni materijali za čas i domaći zadatak</li>
+            <li>Online čas ili uživo na lokaciji Borča</li>
+            <li>Kontinuirano praćenje napretka</li>
+            <li>Podrška prilikom izrade domaćih zadataka</li>
+          </ul>
+          <div class="paket-price">
+            <div class="price-item">
+              <span class="price-number">1000 RSD</span>
+              <span class="price-duration">45 minuta</span>
+            </div>
+            <div class="price-divider">|</div>
+            <div class="price-item">
+              <span class="price-number">1800 RSD</span>
+              <span class="price-duration">90 minuta</span>
+            </div>
+          </div>
+          <a
+            href="#"
+            class="paket-button"
+            data-cal-link="filip-mrdak-fxtf5q/zakazivanje"
+            data-cal-namespace="zakazivanje"
+            data-cal-config='{"layout":"month_view"}'
+          >
+            Zakaži individualni čas
+          </a>
+        </div>
+
+        <!-- Grupni časovi -->
+        <div class="paket-box">
+          <div class="paket-header">
+            <div class="paket-icon">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <h3>Grupni časovi</h3>
+          </div>
+          <ul class="paket-list">
+            <li>Interaktivno učenje u grupi od 2 do 4 učenika</li>
+            <li>Prilagođeni materijali za čas i domaći zadatak</li>
+            <li>Online ili uživo na lokaciji Borča</li>
+            <li>Kontinuirano praćenje napretka i dodatni zadaci</li>
+            <li>Podrška prilikom izrade domaćih zadataka</li>
+          </ul>
+          <div class="paket-price">
+            <div class="price-item">
+              <span class="price-number">700 RSD</span>
+              <span class="price-duration">45 minuta</span>
+            </div>
+            <div class="price-divider">|</div>
+            <div class="price-item">
+              <span class="price-number">1300 RSD</span>
+              <span class="price-duration">90 minuta</span>
+            </div>
+          </div>
+          <a href="grupni-cas.html" class="paket-button">Zakaži grupni čas</a>
+        </div>
+      </div>
+    </main>
+
+    <div class="strelica-gore">
+      <a href="#" id="strelica-pocetak">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+
+    <footer class="donji-meni">
+      <div class="container">
+        <div class="footer-sadrzaj">
+          <div class="footer-logo">
+            <h3>LOGIC MATEMATIKA</h3>
+            <p>Vaš put ka uspehu u matematici</p>
+          </div>
+          <div class="footer-linkovi">
+            <h4>Brzi linkovi</h4>
+            <a href="predmeti.html">Paketi časova</a>
+            <a href="tehnikeucenja.html">Tehnike učenja</a>
+            <a href="onama.html">O nama</a>
+            <a href="index.html#kontakt">Kontakt</a>
+          </div>
+          <div class="footer-kontakt">
+            <h4>Kontaktirajte nas</h4>
+            <p><i class="fa-solid fa-phone"></i> +381 64 123 4567</p>
+            <p><i class="fa-solid fa-envelope"></i> info@logicmatematika.rs</p>
+            <div class="footer-socijal">
+              <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+              <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-copyright">
+          <p>© 2025 Logic Matematika. Sva prava zadržana.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script/global.js"></script>
+    <script src="script/predmeti.js"></script>
+    <script src="script/cal-init.js"></script>
+  </body>
+</html>

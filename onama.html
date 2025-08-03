@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>O nama - Logic matematika</title>
+    <script
+      src="https://kit.fontawesome.com/5bd33e4989.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/registracija.css" />
+  </head>
+  <body>
+    <div class="meni-gornji" id="meni">
+      <div class="container">
+        <a href="index.html" id="logo-ime">LOGIC MATEMATIKA</a>
+        <nav class="nav-linkovi">
+          <a href="predmeti.html" id="pr"><i class="fa-solid fa-book"></i>PAKETI</a>
+          <a href="tehnikeucenja.html" id="th"><i class="fa-solid fa-brain"></i>TEHNIKE UČENJA</a>
+          <a href="onama.html" id="rg"><i class="fa-solid fa-user"></i>O NAMA</a>
+          <a href="index.html#kontakt" class="dugme-kontakt"><i class="fa-solid fa-phone"></i>KONTAKT</a>
+        </nav>
+        <a href="javascript:void(0);" class="ikonica" onclick="funkcijaPadajuciMeni()">
+          <i class="fa-solid fa-bars"></i>
+        </a>
+      </div>
+    </div>
+
+    <main class="kontakt-container">
+      <!-- Hero sekcija o nama -->
+      <div class="o-nama-hero">
+        <h1>O nama</h1>
+      </div>
+
+      <!-- O predavaču sekcija -->
+      <section class="info-predavac" id="o-predavacu">
+        <div class="predavac-sadrzaj">
+          <div class="predavac-slika">
+            <div class="placeholder-slika">
+              <i class="fa-solid fa-user-graduate"></i>
+            </div>
+          </div>
+          <div class="predavac-info">
+            <h2>Filip Mrdak</h2>
+            <h3>Diplomirani matematičar i edukator</h3>
+            <p>
+              Sa preko 5 godina iskustva u radu sa učenicima svih uzrasta, specijalizovan sam za individualni pristup 
+              i prilagođavanje nastavnih metoda potrebama svakog učenika. Moja misija je da matematiku učinim 
+              pristupačnom i razumljivom, bez obzira na trenutni nivo znanja.
+            </p>
+            <div class="predavac-kvalifikacije">
+              <div class="kvalifikacija">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <div>
+                  <h4>Obrazovanje</h4>
+                  <p>Master matematičkih nauka, Matematički fakultet Beograd</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Naš pristup sekcija -->
+      <section class="nas-pristup">
+        <h2>Naš pristup nastavi</h2>
+        <div class="pristup-grid">
+          <div class="pristup-kartica">
+            <i class="fa-solid fa-users"></i>
+            <h3>Individualizovan program</h3>
+            <p>Svaki učenik dobija personalizovan plan rada prilagođen njegovom tempu učenja i ciljevima</p>
+          </div>
+          <div class="pristup-kartica">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h3>Praktični primeri</h3>
+            <p>Koristimo primere iz svakodnevnog života kako bi matematika bila zanimljiva i razumljiva</p>
+          </div>
+          <div class="pristup-kartica">
+            <i class="fa-solid fa-comments"></i>
+            <h3>Stalna komunikacija</h3>
+            <p>Redovno praćenje napretka i komunikacija sa učenicima i roditeljima</p>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="forma-pitanje" id="forma">
+        <form
+          action="https://formsubmit.co/fmrdak@gmail.com"
+          method="POST"
+          class="forma"
+        >
+          <h2 style="margin-bottom: 20px">Postavite pitanje</h2>
+
+          <label for="ime">Ime i prezime</label>
+          <input
+            type="text"
+            id="ime"
+            name="Ime"
+            required
+            placeholder="Vaše ime i prezime"
+          />
+
+          <label for="email">E-mail</label>
+          <input
+            type="email"
+            id="email"
+            name="Email"
+            required
+            placeholder="Vaš e-mail"
+          />
+
+          <label for="pitanje">Vaše pitanje</label>
+          <textarea
+            id="pitanje"
+            name="Poruka"
+            rows="5"
+            required
+            placeholder="Unesite pitanje u vezi časova, termina ili cene..."
+          ></textarea>
+
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="submit" value="Pošalji pitanje" />
+        </form>
+      </section>
+    </main>
+
+    <div class="strelica-gore">
+      <a href="#" id="strelica-pocetak">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+
+    <footer class="donji-meni">
+      <div class="container">
+        <div class="footer-sadrzaj">
+          <div class="footer-logo">
+            <h3>LOGIC MATEMATIKA</h3>
+            <p>Vaš put ka uspehu u matematici</p>
+          </div>
+          <div class="footer-linkovi">
+            <h4>Brzi linkovi</h4>
+            <a href="predmeti.html">Paketi časova</a>
+            <a href="tehnikeucenja.html">Tehnike učenja</a>
+            <a href="onama.html">O nama</a>
+            <a href="index.html#kontakt">Kontakt</a>
+          </div>
+          <div class="footer-kontakt">
+            <h4>Kontaktirajte nas</h4>
+            <p><i class="fa-solid fa-phone"></i> +381 64 123 4567</p>
+            <p><i class="fa-solid fa-envelope"></i> info@logicmatematika.rs</p>
+            <div class="footer-socijal">
+              <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+              <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-copyright">
+          <p>© 2025 Logic Matematika. Sva prava zadržana.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="script/global.js"></script>
+  </body>
+</html>

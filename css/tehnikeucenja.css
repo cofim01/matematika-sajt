@@ -1,0 +1,250 @@
+/* Tehnike učenja stranica - optimizovan CSS */
+
+/* Tehnike container */
+.tehnike-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 20px;
+  min-height: calc(100vh - 200px);
+}
+
+/* Header sekcija */
+.tehnike-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.tehnike-header h1 {
+  font-size: clamp(42px, 5vw, 56px);
+  font-weight: 800;
+  color: var(--dark-color);
+  margin-bottom: 16px;
+}
+
+.tehnike-header p {
+  font-size: 20px;
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+/* Grid layout za tehnike */
+.tehnike-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+/* Kartica za svaku tehniku */
+.tehnika-kartica {
+  background: white;
+  border-radius: 20px;
+  padding: 50px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid #f1f5f9;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.tehnika-kartica:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: transparent;
+}
+
+/* Ikona */
+.tehnika-ikona {
+  width: 100px;
+  height: 100px;
+  background: var(--gradient-primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  box-shadow: var(--shadow-lg);
+}
+
+.tehnika-ikona i {
+  font-size: 45px;
+  color: white;
+}
+
+/* Naslov i tekst */
+.tehnika-kartica h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--dark-color);
+  margin-bottom: 20px;
+}
+
+.tehnika-kartica p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #64748b;
+  margin-bottom: 30px;
+  max-width: 500px;
+}
+
+/* Dugme */
+.tehnika-dugme {
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: var(--border-radius);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+}
+
+.tehnika-dugme:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+}
+
+/* Pomodoro widget */
+.pomodoro-widget {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 30px;
+  margin-top: 20px;
+  width: 100%;
+  max-width: 350px;
+}
+
+.timer-display {
+  background: var(--gradient-primary);
+  color: white;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.timer-label {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+#time {
+  font-size: 56px;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.timer-btn {
+  background: white;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.timer-btn:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Responsive dizajn */
+@media (max-width: 1100px) {
+  .tehnike-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .tehnike-container {
+    padding: 80px 20px;
+  }
+  
+  .tehnike-header {
+    margin-bottom: 60px;
+  }
+  
+  .tehnike-header h1 {
+    font-size: 36px;
+  }
+  
+  .tehnike-header p {
+    font-size: 18px;
+  }
+  
+  .tehnike-grid {
+    gap: 30px;
+  }
+  
+  .tehnika-kartica {
+    padding: 40px 30px;
+  }
+  
+  .tehnika-ikona {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .tehnika-ikona i {
+    font-size: 36px;
+  }
+  
+  .tehnika-kartica h2 {
+    font-size: 26px;
+  }
+  
+  .tehnika-kartica p {
+    font-size: 16px;
+  }
+  
+  #time {
+    font-size: 48px;
+  }
+  
+  .timer-display {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tehnika-kartica {
+    padding: 30px 20px;
+  }
+  
+  .tehnika-kartica h2 {
+    font-size: 22px;
+  }
+  
+  .pomodoro-widget {
+    padding: 20px;
+  }
+  
+  .timer-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  
+  #time {
+    font-size: 36px;
+  }
+}
